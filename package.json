@@ -1,0 +1,29 @@
+{
+  "name": "@ai-native-solutions/fallboot-mcp",
+  "version": "1.0.0",
+  "description": "FallBoot Model Context Protocol server · stdio · tools + resources for portable estate bundling",
+  "type": "module",
+  "main": "src/index.js",
+  "bin": {
+    "fallboot-mcp": "src/index.js"
+  },
+  "files": ["src", "README.md", "LICENSE"],
+  "keywords": ["mcp", "model-context-protocol", "fallboot", "claude", "offline", "ai-native"],
+  "author": "AI-Native Solutions",
+  "license": "MIT",
+  "homepage": "https://github.com/sjgant80-hub/fallboot-mcp",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/sjgant80-hub/fallboot-mcp.git"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.0.0",
+    "@ai-native-solutions/fallboot-sdk": "^1.0.0"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "publishConfig": {
+    "access": "public"
+  }
+}
